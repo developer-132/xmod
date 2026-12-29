@@ -1,10 +1,10 @@
 
 
 (() => {
-  // <-- CHANGE THIS: the CSS selector for the element you want to edit
+  // selector
   const selector = "p";
 
-  // <-- CHANGE THIS: the new text you want to show
+  // text
   const newText = "XMod is working :D | XMod 0.1.0 by Team132";
 
   function applyPatch() {
