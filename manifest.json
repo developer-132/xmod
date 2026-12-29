@@ -1,15 +1,18 @@
 {
   "manifest_version": 3,
-  "name": "XMod Patcher",
-  "version": "1.0.0",
-  "description": "Making your web experience better since 2026 :)",
+  "name": "XMod",
+  "version": "0.1.1",
+  "description": "Improving your web experience since 2026 :)",
+  "web_accessible_resources": [
+    {
+      "resources": ["xmod-api.js", "sites/*"],
+      "matches": ["https://*/*"]
+    }
+  ],
   "content_scripts": [
     {
-      "matches": [
-        "https://*.example.com/*"
-      ],
-      "css": ["sites/example.css"],
-      "js": ["sites/example.js"],
+      "matches": ["https://*/*"],
+      "js": ["router.js"],
       "run_at": "document_start"
     }
   ]
