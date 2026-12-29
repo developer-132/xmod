@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "XMod Patcher",
+  "version": "1.0.0",
+  "description": "Making your web experience better since 2026 :)",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.example.com/*"
+      ],
+      "css": ["sites/example.css"],
+      "js": ["sites/example.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+/* Tests XMod is working... */
+
+html {
+    color-scheme: light dark !important;
+    background: light-dark(#B3E5FC, #0a0045) !important;
+}
