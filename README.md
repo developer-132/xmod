@@ -19,3 +19,6 @@ To make a site not supported by XMod work with it, you have to make two files:
 
 So if you want to mod example.com, then they would be called example.com.js, and example.com.css.
 Once you've put code in these files (or you got an AI to :/), then put them in the sites folder in the extension, then reload the extension, and you're done!
+
+## XMod Scripting API
+_info will be listed here soon..._
